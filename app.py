@@ -12,7 +12,7 @@ st.set_page_config(page_title="Daraz Daily Orders Prediction", layout="wide")
 st.title("Daily Orders Prediction — Comparative Regression App")
 st.write(
     "Enter today's business inputs to forecast expected daily orders and compare all three "
-    "models evaluated in Assignment 04 (**Linear Regression**, **Decision Tree**, and **Random Forest**)."
+    "(**Linear Regression**, **Decision Tree**, and **Random Forest**)."
 )
 
 SEED = 42
